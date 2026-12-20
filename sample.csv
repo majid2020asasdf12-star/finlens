@@ -1,0 +1,7 @@
+transaction_id,date,amount,status,category,channel,customer_id
+TX-001,2026-11-01,100,completed,Retail,Card,C1
+TX-002,2026-11-02,150,completed,Food,Wallet,C2
+TX-003,2026-11-03,5500,failed,Retail,Card,C3
+TX-004,2026-11-04,-25,completed,Food,Wallet,C2
+TX-004,2026-11-05,25,pending,Food,Wallet,C2
+TX-005,2026-11-06,20,unknown,Travel,Card,C4
